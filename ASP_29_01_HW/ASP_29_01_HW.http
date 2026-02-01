@@ -16,14 +16,14 @@ Content-Type: application/json
 {
   "title": "Summer Updated",
   "author": "Leon Corn",
-  "year": 2001
+  "year": 2002
 }
 ###
 PUT {{ASP_29_01_HW_HostAddress}}/api/books/4
 Content-Type: application/json
 {
   "title": "Summer Updated",
-  "author": "Leon Ner",
+  "author": "Leon Nero",
   "year": 2001
 }
 ###

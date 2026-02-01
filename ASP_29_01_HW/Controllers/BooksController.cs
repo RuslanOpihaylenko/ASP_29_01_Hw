@@ -1,4 +1,5 @@
 ﻿using ASP_29_01_HW.Models;
+using ASP_29_01_HW.Services;
 using Microsoft.AspNetCore.Mvc;
 
 namespace ASP_29_01_HW.Controllers
@@ -6,25 +7,19 @@ namespace ASP_29_01_HW.Controllers
     [ApiController]
     [Route("api/[controller]")]
 
-    public class BooksController : ControllerBase
+    public class BooksController(BookService _bookService) : ControllerBase
     {
-        private List<Book> Books = new()
-        {
-            new Book(1, "Summer", "Leon", 2000),
-            new Book(2, "Spring", "Nour", 2010),
-            new Book(3, "Winter", "Krai", 2020),
-            new Book(4, "Autumn", "Bober", 2030)
-        };
+
         [HttpGet]
         public ICollection<Book> GetBooks()
         {
-            return Books;
+            return _bookService.GetAll();
         }
         [HttpGet]
         [Route("{id:int:min(1)}")]
         public string GetBookById([FromRoute] int id)
         {
-            Book? book = Books.FirstOrDefault(book => book.Id == id);
+            Book? book = _bookService.GetAll().FirstOrDefault(book => book.Id == id);
             if (book != null)
             {
                 return $"Your book : {book.Title} {book.Author} {book.Year}";
@@ -43,7 +38,7 @@ namespace ASP_29_01_HW.Controllers
 
             if (author != null)
             {
-                Book? book = Books.FirstOrDefault(b =>
+                Book? book = _bookService.GetAll().FirstOrDefault(b =>
                     b.Title.CompareTo(title) == 0 &&
                     b.Author.CompareTo(author) == 0);
 
@@ -52,8 +47,9 @@ namespace ASP_29_01_HW.Controllers
 
                 return Results.Ok(book);
             }
-            else {
-                Book? bookByTitle = Books.FirstOrDefault(b =>
+            else
+            {
+                Book? bookByTitle = _bookService.GetAll().FirstOrDefault(b =>
                     b.Title.CompareTo(title) == 0);
 
                 if (bookByTitle == null)
@@ -82,17 +78,17 @@ namespace ASP_29_01_HW.Controllers
                 return BadRequest("Write correct Year");
             }
 
-            int newId = Books.Any() ? Books.Max(b => b.Id) + 1 : 1;
+            int newId = _bookService.GetAll().Any() ? _bookService.GetAll().Max(b => b.Id) + 1 : 1;
             Console.WriteLine(newId);
             book.Id = newId;
-            Books.Add(book);
-            Console.WriteLine(Books.Count);
+            _bookService.Add(book);
+            Console.WriteLine(_bookService.GetAll().Count);
 
-            return Ok();
-            //return CreatedAtAction(nameof(GetBookById), new { id = book.Id }, book);
+
+            return CreatedAtAction(nameof(GetBookById), new { id = book.Id }, book);
         }
         [HttpPut("{id:int}")]
-        public ActionResult<Book> UpdateBook(int id, [FromBody] Book update_book) 
+        public ActionResult<Book> UpdateBook(int id, [FromBody] Book update_book)
         {
             if (update_book == null)
             {
@@ -106,8 +102,8 @@ namespace ASP_29_01_HW.Controllers
             {
                 return BadRequest("Write correct Year");
             }
-            Book? book = Books.FirstOrDefault(b => b.Id == id);
-            if (book == null) 
+            Book? book = _bookService.GetAll().FirstOrDefault(b => b.Id == id);
+            if (book == null)
             {
                 return NotFound($"Book with id: {id} not found");
             }
@@ -117,14 +113,14 @@ namespace ASP_29_01_HW.Controllers
             return Ok(book);
         }
         [HttpDelete("{id:int}")]
-        public ActionResult DeleteBook(int id) 
+        public ActionResult DeleteBook(int id)
         {
-            Book? book = Books.FirstOrDefault(b=>b.Id == id);
-            if(book == null)
+            Book? book = _bookService.GetAll().FirstOrDefault(b => b.Id == id);
+            if (book == null)
             {
                 return NotFound($"Book with id: {id} not found");
             }
-            Books.Remove(book);
+            _bookService.GetAll().Remove(book);
             return NoContent();
         }
     }

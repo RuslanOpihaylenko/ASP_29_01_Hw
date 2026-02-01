@@ -1,0 +1,30 @@
+﻿@ASP_29_01_HW_HostAddress = http://localhost:5140
+
+GET {{ASP_29_01_HW_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+GET {{ASP_29_01_HW_HostAddress}}/api/books
+###
+GET {{ASP_29_01_HW_HostAddress}}/api/books/1
+###
+GET {{ASP_29_01_HW_HostAddress}}/api/books/search?title=Summer&&author=Leon
+###
+POST {{ASP_29_01_HW_HostAddress}}/api/books
+Content-Type: application/json
+
+{
+  "title": "Summer Updated",
+  "author": "Leon Corn",
+  "year": 2002
+}
+###
+PUT {{ASP_29_01_HW_HostAddress}}/api/books/4
+Content-Type: application/json
+{
+  "title": "Summer Updated",
+  "author": "Leon Nero",
+  "year": 2001
+}
+###
+DELETE {{ASP_29_01_HW_HostAddress}}/api/books/4

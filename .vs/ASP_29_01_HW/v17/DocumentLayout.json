@@ -3,20 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\rysya\\Desktop\\ASP_29_01_HW\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C219173E-76C1-4AE5-B37B-E5426591E2D9}|ASP_29_01_HW\\ASP_29_01_HW.csproj|c:\\users\\rysya\\desktop\\asp_29_01_hw\\asp_29_01_hw\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C219173E-76C1-4AE5-B37B-E5426591E2D9}|ASP_29_01_HW\\ASP_29_01_HW.csproj|solutionrelative:asp_29_01_hw\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C219173E-76C1-4AE5-B37B-E5426591E2D9}|ASP_29_01_HW\\ASP_29_01_HW.csproj|c:\\users\\rysya\\desktop\\asp_29_01_hw\\asp_29_01_hw\\service\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C219173E-76C1-4AE5-B37B-E5426591E2D9}|ASP_29_01_HW\\ASP_29_01_HW.csproj|solutionrelative:asp_29_01_hw\\service\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C219173E-76C1-4AE5-B37B-E5426591E2D9}|ASP_29_01_HW\\ASP_29_01_HW.csproj|c:\\users\\rysya\\desktop\\asp_29_01_hw\\asp_29_01_hw\\asp_29_01_hw.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
-      "RelativeMoniker": "D:0:0:{C219173E-76C1-4AE5-B37B-E5426591E2D9}|ASP_29_01_HW\\ASP_29_01_HW.csproj|solutionrelative:asp_29_01_hw\\asp_29_01_hw.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+      "AbsoluteMoniker": "D:0:0:{C219173E-76C1-4AE5-B37B-E5426591E2D9}|ASP_29_01_HW\\ASP_29_01_HW.csproj|c:\\users\\rysya\\desktop\\asp_29_01_hw\\asp_29_01_hw\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C219173E-76C1-4AE5-B37B-E5426591E2D9}|ASP_29_01_HW\\ASP_29_01_HW.csproj|solutionrelative:asp_29_01_hw\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{C219173E-76C1-4AE5-B37B-E5426591E2D9}|ASP_29_01_HW\\ASP_29_01_HW.csproj|c:\\users\\rysya\\desktop\\asp_29_01_hw\\asp_29_01_hw\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C219173E-76C1-4AE5-B37B-E5426591E2D9}|ASP_29_01_HW\\ASP_29_01_HW.csproj|solutionrelative:asp_29_01_hw\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C219173E-76C1-4AE5-B37B-E5426591E2D9}|ASP_29_01_HW\\ASP_29_01_HW.csproj|c:\\users\\rysya\\desktop\\asp_29_01_hw\\asp_29_01_hw\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{C219173E-76C1-4AE5-B37B-E5426591E2D9}|ASP_29_01_HW\\ASP_29_01_HW.csproj|solutionrelative:asp_29_01_hw\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C219173E-76C1-4AE5-B37B-E5426591E2D9}|ASP_29_01_HW\\ASP_29_01_HW.csproj|c:\\users\\rysya\\desktop\\asp_29_01_hw\\asp_29_01_hw\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C219173E-76C1-4AE5-B37B-E5426591E2D9}|ASP_29_01_HW\\ASP_29_01_HW.csproj|solutionrelative:asp_29_01_hw\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C219173E-76C1-4AE5-B37B-E5426591E2D9}|ASP_29_01_HW\\ASP_29_01_HW.csproj|c:\\users\\rysya\\desktop\\asp_29_01_hw\\asp_29_01_hw\\asp_29_01_hw.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{C219173E-76C1-4AE5-B37B-E5426591E2D9}|ASP_29_01_HW\\ASP_29_01_HW.csproj|solutionrelative:asp_29_01_hw\\asp_29_01_hw.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,42 +30,56 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 0,
+              "Title": "BookService.cs",
+              "DocumentMoniker": "C:\\Users\\rysya\\Desktop\\ASP_29_01_HW\\ASP_29_01_HW\\Service\\BookService.cs",
+              "RelativeDocumentMoniker": "ASP_29_01_HW\\Service\\BookService.cs",
+              "ToolTip": "C:\\Users\\rysya\\Desktop\\ASP_29_01_HW\\ASP_29_01_HW\\Service\\BookService.cs",
+              "RelativeToolTip": "ASP_29_01_HW\\Service\\BookService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T15:52:42.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "Book.cs",
               "DocumentMoniker": "C:\\Users\\rysya\\Desktop\\ASP_29_01_HW\\ASP_29_01_HW\\Models\\Book.cs",
               "RelativeDocumentMoniker": "ASP_29_01_HW\\Models\\Book.cs",
               "ToolTip": "C:\\Users\\rysya\\Desktop\\ASP_29_01_HW\\ASP_29_01_HW\\Models\\Book.cs",
               "RelativeToolTip": "ASP_29_01_HW\\Models\\Book.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAUAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-30T09:52:52.547Z"
+              "WhenOpened": "2026-01-30T09:52:52.547Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "BooksController.cs",
               "DocumentMoniker": "C:\\Users\\rysya\\Desktop\\ASP_29_01_HW\\ASP_29_01_HW\\Controllers\\BooksController.cs",
               "RelativeDocumentMoniker": "ASP_29_01_HW\\Controllers\\BooksController.cs",
               "ToolTip": "C:\\Users\\rysya\\Desktop\\ASP_29_01_HW\\ASP_29_01_HW\\Controllers\\BooksController.cs",
               "RelativeToolTip": "ASP_29_01_HW\\Controllers\\BooksController.cs",
-              "ViewState": "AgIAAGsAAAAAAAAAAAAAAH4AAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAwA0AAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-30T09:44:22.776Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "ASP_29_01_HW.http",
               "DocumentMoniker": "C:\\Users\\rysya\\Desktop\\ASP_29_01_HW\\ASP_29_01_HW\\ASP_29_01_HW.http",
               "RelativeDocumentMoniker": "ASP_29_01_HW\\ASP_29_01_HW.http",
               "ToolTip": "C:\\Users\\rysya\\Desktop\\ASP_29_01_HW\\ASP_29_01_HW\\ASP_29_01_HW.http",
               "RelativeToolTip": "ASP_29_01_HW\\ASP_29_01_HW.http",
-              "ViewState": "AgIAAAgAAAAAAAAAAAA6wBkAAAAXAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
               "WhenOpened": "2026-01-30T09:42:20.609Z",
               "EditorCaption": ""
